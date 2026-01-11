@@ -1,0 +1,22 @@
+
+{
+  "name": "jeetoPay Digital Wallet",
+  "short_name": "jeetoPay",
+  "description": "Secure Digital Wallet for Pakistan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0070ba",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/initials/svg?seed=JP&backgroundColor=0070ba",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/initials/svg?seed=JP&backgroundColor=0070ba",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

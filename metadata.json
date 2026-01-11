@@ -1,0 +1,7 @@
+{
+  "name": " jeetoPay",
+  "description": "A high-end, mobile-first digital wallet application for Pakistan featuring PKR transactions, QR payments, stock investments, and AI-powered financial insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
